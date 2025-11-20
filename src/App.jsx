@@ -2,9 +2,9 @@
 
 import React, { Suspense, lazy } from "react";
 import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
-import Navbar from "./components/Navbar";
-import Footer from "./components/Footer";
-import ErrorBoundary from "./components/ErrorBoundary";
+import Navbar from "./Components/Navbar";
+import Footer from "./Components/Footer";
+import ErrorBoundary from "./Components/ErrorBoundary";
 
 // Lazy loaded pages
 const Home = lazy(() => import("./Pages/Home"));
