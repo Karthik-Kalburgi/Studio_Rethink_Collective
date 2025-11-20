@@ -12,7 +12,7 @@ const About = lazy(()=> import('./Pages/About'))
 const Services = lazy(() => import("./Pages/Services"));
 const Projects = lazy(() => import("./pages/Projects"));
 const GetInTouch = lazy(() => import("./Pages/GetInTouch"));
-const ErrorFallback = lazy(() => import("./pages/ErrorFallback"));
+const ErrorFallback = lazy(() => import("./Pages/ErrorFallback"));
 
 // Loading Spinner Component
 const LoadingSpinner = () => (
