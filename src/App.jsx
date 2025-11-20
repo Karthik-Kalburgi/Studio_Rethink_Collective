@@ -10,7 +10,7 @@ import ErrorBoundary from "./Components/ErrorBoundary";
 const Home = lazy(() => import("./Pages/Home"));
 const About = lazy(()=> import('./Pages/About'))
 const Services = lazy(() => import("./Pages/Services"));
-const Projects = lazy(() => import("./pages/Projects"));
+const Projects = lazy(() => import("./Pages/Projects"));
 const GetInTouch = lazy(() => import("./Pages/GetInTouch"));
 const ErrorFallback = lazy(() => import("./Pages/ErrorFallback"));
 
